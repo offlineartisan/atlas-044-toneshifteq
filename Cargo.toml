@@ -1,6 +1,6 @@
 [package]
 name = "atlas-044-toneshifteq"
-version = "0.3.0"
+version = "0.4.0"
 edition = "2024"
 license = "MIT"
 description = "12-band corrective & mastering equalizer"
