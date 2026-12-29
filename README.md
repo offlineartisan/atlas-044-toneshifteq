@@ -1,10 +1,16 @@
 # atlas-044-toneshifteq
 
-12-band corrective & mastering equalizer
+**Pencil curve** · Sketch an equalization curve and fit bands to it.
+
+![Atlas 044 Pencil curve CLAP editor with Depth, Tilt, Shift and Blend controls](docs/screenshot.png)
+
+[More in EQ and dynamics](https://github.com/offlineartisan/gedk-atlas#eq-and-dynamics) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [brummer10/ToneShiftEQ](https://github.com/brummer10/ToneShiftEQ) (BSD-3-Clause) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — 12-band corrective & mastering equalizer
 
 ## Download (Linux & macOS CLAP)
 
